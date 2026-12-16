@@ -1,0 +1,1 @@
+"""AOTA application package."""
