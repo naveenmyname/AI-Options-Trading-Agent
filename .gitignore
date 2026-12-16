@@ -1,0 +1,61 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testing and development caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Market data
+/data/
+
+# Trained AI models
+/models/
+
+# Application and trading logs
+/logs/
+*.log
+
+# Local databases
+/databases/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated backtesting results
+/backtests/
+
+# Generated reports
+/reports/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak

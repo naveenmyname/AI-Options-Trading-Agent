@@ -1,0 +1,36 @@
+{
+    "trading_mode": "paper",
+    "live_trading_enabled": false,
+    "order_execution_enabled": false,
+    "allowed_underlyings": [
+        "SPY",
+        "QQQ"
+    ],
+    "allowed_decisions": [
+        "BUY_CALL",
+        "BUY_PUT",
+        "NO_TRADE"
+    ],
+    "restrictions": {
+        "allow_0dte": false,
+        "allow_short_options": false,
+        "allow_option_spreads": false,
+        "allow_margin": false,
+        "allow_model_to_modify_risk_limits": false,
+        "allow_automatic_live_promotion": false
+    },
+    "risk_limits": {
+        "max_risk_per_trade_usd": null,
+        "max_daily_loss_usd": null,
+        "max_open_positions": null,
+        "max_contracts_per_trade": null
+    },
+    "safety": {
+        "kill_switch_active": true,
+        "block_on_missing_data": true,
+        "block_on_stale_data": true,
+        "block_on_api_error": true,
+        "block_on_abnormal_spread": true,
+        "require_validated_model": true
+    }
+}
